@@ -1,0 +1,6 @@
+﻿namespace BookManager.DataBase
+{
+    public class DataBase
+    {
+    }
+}
